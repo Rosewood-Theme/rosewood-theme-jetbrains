@@ -1,0 +1,55 @@
+{
+	"name": "$variantName",
+	"dark": $isDark,
+	"author": "Rosewood Theme",
+	"editorScheme": "/theme/$variantName.xml",
+	"ui": {
+		"*": {
+			"background": "$base",
+			"foreground": "$text",
+			"selectionBackground": "$highlightMed",
+			"selectionForeground": "$text",
+			"selectionInactiveBackground": "$highlightLow",
+			"selectionInactiveForeground": "$text",
+			"borderColor": "$overlay",
+			"disabledForeground": "$muted"
+		},
+		"Button": {
+			"default.startBackground": "$primary",
+			"default.endBackground": "$primary",
+			"default.foreground": "$onPrimary",
+			"startBackground": "$surface",
+			"endBackground": "$surface"
+		},
+		"Link": {
+			"activeForeground": "$primary",
+			"hoverForeground": "$primary",
+			"visitedForeground": "$secondary"
+		},
+		"List": {
+			"background": "$base",
+			"foreground": "$text",
+			"selectionBackground": "$highlightHigh",
+			"selectionForeground": "$text",
+			"selectionInactiveBackground": "$highlightLow"
+		},
+		"ToolWindow": {
+			"background": "$base",
+			"Header.background": "$surface"
+		},
+		"Editor": {
+			"background": "$base",
+			"foreground": "$text"
+		},
+		"EditorTabs": {
+			"background": "$surface",
+			"underlinedTabBackground": "$highlightLow",
+			"underlineColor": "$primary",
+			"inactiveUnderlineColor": "$overlay"
+		},
+		"ScrollBar": {
+			"thumbColor": "$overlay",
+			"hoverThumbColor": "$muted"
+		}
+	}
+}

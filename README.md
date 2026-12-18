@@ -1,0 +1,43 @@
+# Rosewood Theme (JetBrains)
+
+The JetBrains port of [Rosewood Theme](https://rosewoodtheme.com/) — one plugin
+covers every IntelliJ-platform IDE (IntelliJ IDEA, PyCharm, WebStorm,
+PhpStorm, Rider, and the rest).
+
+Currently ported: **Rosewood** (dark) and **Aspen** (light). The other four
+variants (Spruce, Mahogany, Birch, Maple) aren't wired up yet — see the head
+repo's `NEXT-PORTS.md` for status.
+
+## Install
+
+Not yet published to the JetBrains Marketplace. For now, build and install
+locally:
+
+```sh
+./gradlew buildPlugin
+```
+
+Then in your IDE: **Settings → Plugins → ⚙️ → Install Plugin from Disk...**
+and pick the zip from `build/distributions/`.
+
+Once installed, pick a variant under **Settings → Appearance & Behavior →
+Appearance → Theme**.
+
+## Developing
+
+This repo holds only what the JetBrains plugin needs — the generated editor
+color scheme XML, the theme.json UI wrapper, and the Gradle/plugin packaging
+config. The palette (`pinecone.config.js`) and the generator script that
+produces `src/main/resources/theme/*.xml` and `*.theme.json` both live in the
+[head repo](https://github.com/Rosewood-Theme/rosewood-theme), which writes
+its output into this repo (expects this repo checked out as a sibling
+directory). See that repo's README for how to regenerate.
+
+`src/main/resources/theme/_pinecone-scheme-template.xml` and
+`_pinecone-theme-template.json` are the source templates the generator fills
+in — don't hand-edit the generated `*.xml`/`*.theme.json` files next to them,
+since a rebuild overwrites them.
+
+## License
+
+MIT — see [LICENSE](LICENSE).

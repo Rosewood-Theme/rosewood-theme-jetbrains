@@ -1,0 +1,201 @@
+<scheme name="$variantName" version="1" parent_scheme="Default">
+	<colors>
+		<option name="CARET_COLOR" value="$muted"/>
+		<option name="CARET_ROW_COLOR" value="$highlightLow"/>
+		<option name="SELECTION_BACKGROUND" value="$highlightLow"/>
+		<option name="SELECTION_FOREGROUND" value="$text"/>
+		<option name="RIGHT_MARGIN_COLOR" value="$overlay"/>
+		<option name="INDENT_GUIDE" value="$highlightHigh"/>
+		<option name="SELECTED_INDENT_GUIDE" value="$muted"/>
+		<option name="WHITESPACES" value="$muted"/>
+		<option name="GUTTER_BACKGROUND" value="$base"/>
+		<option name="LINE_NUMBERS_COLOR" value="$subtle"/>
+		<option name="ADDED_LINES_COLOR" value="$class"/>
+		<option name="MODIFIED_LINES_COLOR" value="$function"/>
+		<option name="DELETED_LINES_COLOR" value="$error"/>
+	</colors>
+	<attributes>
+		<option name="TEXT">
+			<value>
+				<option name="FOREGROUND" value="$text"/>
+				<option name="BACKGROUND" value="$base"/>
+			</value>
+		</option>
+		<option name="DEFAULT_LINE_COMMENT">
+			<value>
+				<option name="FOREGROUND" value="$subtle"/>
+				<option name="FONT_TYPE" value="2"/>
+			</value>
+		</option>
+		<option name="DEFAULT_BLOCK_COMMENT">
+			<value>
+				<option name="FOREGROUND" value="$subtle"/>
+				<option name="FONT_TYPE" value="2"/>
+			</value>
+		</option>
+		<option name="DEFAULT_DOC_COMMENT">
+			<value>
+				<option name="FOREGROUND" value="$subtle"/>
+				<option name="FONT_TYPE" value="2"/>
+			</value>
+		</option>
+		<option name="DEFAULT_KEYWORD">
+			<value>
+				<option name="FOREGROUND" value="$keyword"/>
+			</value>
+		</option>
+		<option name="DEFAULT_STRING">
+			<value>
+				<option name="FOREGROUND" value="$constant"/>
+			</value>
+		</option>
+		<option name="DEFAULT_NUMBER">
+			<value>
+				<option name="FOREGROUND" value="$constant"/>
+			</value>
+		</option>
+		<option name="DEFAULT_FUNCTION_DECLARATION">
+			<value>
+				<option name="FOREGROUND" value="$function"/>
+			</value>
+		</option>
+		<option name="DEFAULT_FUNCTION_CALL">
+			<value>
+				<option name="FOREGROUND" value="$function"/>
+			</value>
+		</option>
+		<option name="DEFAULT_CLASS_NAME">
+			<value>
+				<option name="FOREGROUND" value="$class"/>
+			</value>
+		</option>
+		<option name="DEFAULT_INTERFACE_NAME">
+			<value>
+				<option name="FOREGROUND" value="$class"/>
+			</value>
+		</option>
+		<option name="DEFAULT_CONSTANT">
+			<value>
+				<option name="FOREGROUND" value="$constant"/>
+			</value>
+		</option>
+		<option name="DEFAULT_IDENTIFIER">
+			<value>
+				<option name="FOREGROUND" value="$text"/>
+			</value>
+		</option>
+		<option name="DEFAULT_LOCAL_VARIABLE">
+			<value>
+				<option name="FOREGROUND" value="$text"/>
+			</value>
+		</option>
+		<option name="DEFAULT_INSTANCE_FIELD">
+			<value>
+				<option name="FOREGROUND" value="$text"/>
+			</value>
+		</option>
+		<option name="DEFAULT_STATIC_FIELD">
+			<value>
+				<option name="FOREGROUND" value="$text"/>
+			</value>
+		</option>
+		<option name="DEFAULT_GLOBAL_VARIABLE">
+			<value>
+				<option name="FOREGROUND" value="$text"/>
+			</value>
+		</option>
+		<option name="DEFAULT_PARAMETER">
+			<value>
+				<option name="FOREGROUND" value="$parameter"/>
+			</value>
+		</option>
+		<option name="DEFAULT_LABEL">
+			<value>
+				<option name="FOREGROUND" value="$keyword"/>
+			</value>
+		</option>
+		<option name="DEFAULT_METADATA">
+			<value>
+				<option name="FOREGROUND" value="$class"/>
+			</value>
+		</option>
+		<option name="DEFAULT_DOT">
+			<value>
+				<option name="FOREGROUND" value="$keywordDark"/>
+			</value>
+		</option>
+		<option name="DEFAULT_COMMA">
+			<value>
+				<option name="FOREGROUND" value="$keywordDark"/>
+			</value>
+		</option>
+		<option name="DEFAULT_SEMICOLON">
+			<value>
+				<option name="FOREGROUND" value="$keywordDark"/>
+			</value>
+		</option>
+		<option name="DEFAULT_PARENTHS">
+			<value>
+				<option name="FOREGROUND" value="$keywordDark"/>
+			</value>
+		</option>
+		<option name="DEFAULT_BRACKETS">
+			<value>
+				<option name="FOREGROUND" value="$keywordDark"/>
+			</value>
+		</option>
+		<option name="DEFAULT_BRACES">
+			<value>
+				<option name="FOREGROUND" value="$keywordDark"/>
+			</value>
+		</option>
+		<option name="DEFAULT_OPERATION_SIGN">
+			<value>
+				<option name="FOREGROUND" value="$keywordDark"/>
+			</value>
+		</option>
+		<option name="DEFAULT_ENTITY">
+			<value>
+				<option name="FOREGROUND" value="$function"/>
+			</value>
+		</option>
+		<option name="DEFAULT_TAG">
+			<value>
+				<option name="FOREGROUND" value="$class"/>
+			</value>
+		</option>
+		<option name="DEFAULT_ATTRIBUTE">
+			<value>
+				<option name="FOREGROUND" value="$function"/>
+			</value>
+		</option>
+		<option name="DEFAULT_TEMPLATE_LANGUAGE_COLOR">
+			<value>
+				<option name="FOREGROUND" value="$keyword"/>
+			</value>
+		</option>
+		<option name="BAD_CHARACTER">
+			<value>
+				<option name="FOREGROUND" value="$error"/>
+			</value>
+		</option>
+		<option name="ERRORS_ATTRIBUTES">
+			<value>
+				<option name="EFFECT_COLOR" value="$error"/>
+				<option name="EFFECT_TYPE" value="2"/>
+			</value>
+		</option>
+		<option name="WARNING_ATTRIBUTES">
+			<value>
+				<option name="EFFECT_COLOR" value="$constant"/>
+				<option name="EFFECT_TYPE" value="2"/>
+			</value>
+		</option>
+		<option name="TODO_DEFAULT_ATTRIBUTES">
+			<value>
+				<option name="FOREGROUND" value="$class"/>
+				<option name="FONT_TYPE" value="2"/>
+			</value>
+		</option>
+	</attributes>
+</scheme>

@@ -1,0 +1,16 @@
+<idea-plugin>
+	<id>com.rosewoodtheme.jetbrains</id>
+	<name>Rosewood Theme</name>
+	<vendor url="https://rosewoodtheme.com">Rosewood Theme</vendor>
+	<description><![CDATA[
+		A color theme built on one semantic role structure for syntax highlighting,
+		with touches of woodsmoke, fireside amber, and spruce shadow.
+	]]></description>
+
+	<depends>com.intellij.modules.platform</depends>
+
+	<extensions defaultExtensionNs="com.intellij">
+		<themeProvider id="c3e1ee20-d1bf-4c6b-b201-bc6148d663ef" path="/theme/Rosewood.theme.json"/>
+		<themeProvider id="437bdf5d-fcc7-41cd-b11d-6ddb1fb6521f" path="/theme/Aspen.theme.json"/>
+	</extensions>
+</idea-plugin>

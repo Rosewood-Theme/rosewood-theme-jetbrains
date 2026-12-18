@@ -1,0 +1,55 @@
+{
+	"name": "Rosewood",
+	"dark": true,
+	"author": "Rosewood Theme",
+	"editorScheme": "/theme/Rosewood.xml",
+	"ui": {
+		"*": {
+			"background": "#120604",
+			"foreground": "#fbeee3",
+			"selectionBackground": "#6f2f20",
+			"selectionForeground": "#fbeee3",
+			"selectionInactiveBackground": "#2b110b",
+			"selectionInactiveForeground": "#fbeee3",
+			"borderColor": "#652515",
+			"disabledForeground": "#9f6c60"
+		},
+		"Button": {
+			"default.startBackground": "#fdc9fc",
+			"default.endBackground": "#fdc9fc",
+			"default.foreground": "#120604",
+			"startBackground": "#501a0d",
+			"endBackground": "#501a0d"
+		},
+		"Link": {
+			"activeForeground": "#fdc9fc",
+			"hoverForeground": "#fdc9fc",
+			"visitedForeground": "#f99b86"
+		},
+		"List": {
+			"background": "#120604",
+			"foreground": "#fbeee3",
+			"selectionBackground": "#914330",
+			"selectionForeground": "#fbeee3",
+			"selectionInactiveBackground": "#2b110b"
+		},
+		"ToolWindow": {
+			"background": "#120604",
+			"Header.background": "#501a0d"
+		},
+		"Editor": {
+			"background": "#120604",
+			"foreground": "#fbeee3"
+		},
+		"EditorTabs": {
+			"background": "#501a0d",
+			"underlinedTabBackground": "#2b110b",
+			"underlineColor": "#fdc9fc",
+			"inactiveUnderlineColor": "#652515"
+		},
+		"ScrollBar": {
+			"thumbColor": "#652515",
+			"hoverThumbColor": "#9f6c60"
+		}
+	}
+}
