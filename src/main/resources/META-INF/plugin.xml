@@ -1,4 +1,4 @@
-<idea-plugin>
+<idea-plugin url="https://rosewoodtheme.com">
 	<id>com.rosewoodtheme.jetbrains</id>
 	<name>Rosewood Theme</name>
 	<vendor url="https://rosewoodtheme.com">Rosewood Theme</vendor>
