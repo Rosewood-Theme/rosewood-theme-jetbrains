@@ -3,8 +3,32 @@
 	<name>Rosewood Theme</name>
 	<vendor url="https://rosewoodtheme.com">Rosewood Theme</vendor>
 	<description><![CDATA[
-		A color theme built on one semantic role structure for syntax highlighting,
-		with touches of woodsmoke, fireside amber, and spruce shadow.
+		<p><em>A color theme built on one semantic role structure for syntax
+		highlighting, with touches of woodsmoke, fireside amber, and spruce
+		shadow.</em></p>
+
+		<p>A family of 6 original color palettes — three dark (Rosewood, Spruce,
+		Mahogany), three light (Aspen, Birch, Maple) — all mapped onto one
+		shared semantic color role structure, so every variant is built the
+		same way and reasons about contrast and emphasis the same way.</p>
+
+		<p>This theme uses <strong>sparse strong color to highlight what is
+		actually meaningful</strong>:</p>
+		<ul>
+			<li>function definitions, function calls, class names, and constants
+			are highlighted;</li>
+			<li>variables, attributes, and parameters are neutral (the
+			equivalent of plain text);</li>
+			<li>code keywords, code "punctuation," and comments recede
+			visually.</li>
+		</ul>
+
+		<p>Visit <a href="https://rosewoodtheme.com/">rosewoodtheme.com</a> to
+		read more about the rationale behind this color theme and the full
+		semantic color role structure.</p>
+
+		<p>After installing, pick a variant under <strong>Settings/Preferences
+		&gt; Appearance &amp; Behavior &gt; Appearance &gt; Theme</strong>.</p>
 	]]></description>
 
 	<depends>com.intellij.modules.platform</depends>
