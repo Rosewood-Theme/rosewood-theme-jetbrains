@@ -95,12 +95,12 @@
 		     ordinary variable reliably. -->
 		<option name="DEFAULT_INSTANCE_FIELD">
 			<value>
-				<option name="FOREGROUND" value="437c75"/>
+				<option name="FOREGROUND" value="193a31"/>
 			</value>
 		</option>
 		<option name="DEFAULT_STATIC_FIELD">
 			<value>
-				<option name="FOREGROUND" value="437c75"/>
+				<option name="FOREGROUND" value="193a31"/>
 			</value>
 		</option>
 		<option name="DEFAULT_GLOBAL_VARIABLE">
@@ -110,7 +110,7 @@
 		</option>
 		<option name="DEFAULT_PARAMETER">
 			<value>
-				<option name="FOREGROUND" value="519054"/>
+				<option name="FOREGROUND" value="194c32"/>
 			</value>
 		</option>
 		<option name="DEFAULT_LABEL">
