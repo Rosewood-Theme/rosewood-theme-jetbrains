@@ -33,6 +33,17 @@
 			"selectionForeground": "#2e261f",
 			"selectionInactiveBackground": "#f3edef"
 		},
+		"ComboBox": {
+			"background": "#f4f1f2",
+			"nonEditableBackground": "#f4f1f2",
+			"selectionBackground": "#e6d5dc",
+			"selectionForeground": "#2e261f",
+			"ArrowButton": {
+				"background": "#f4f1f2",
+				"nonEditableBackground": "#f4f1f2",
+				"iconColor": "#816e75"
+			}
+		},
 		"ToolWindow": {
 			"background": "#fbf9fa",
 			"Header": {

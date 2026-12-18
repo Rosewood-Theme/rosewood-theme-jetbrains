@@ -33,6 +33,17 @@
 			"selectionForeground": "$text",
 			"selectionInactiveBackground": "$highlightLow"
 		},
+		"ComboBox": {
+			"background": "$surface",
+			"nonEditableBackground": "$surface",
+			"selectionBackground": "$highlightMed",
+			"selectionForeground": "$text",
+			"ArrowButton": {
+				"background": "$surface",
+				"nonEditableBackground": "$surface",
+				"iconColor": "$muted"
+			}
+		},
 		"ToolWindow": {
 			"background": "$base",
 			"Header": {
