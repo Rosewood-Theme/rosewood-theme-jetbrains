@@ -1,5 +1,5 @@
 {
-	"name": "$variantName",
+	"name": "$displayName",
 	"dark": $isDark,
 	"author": "Rosewood Theme",
 	"editorScheme": "/theme/$variantName.xml",

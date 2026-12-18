@@ -1,4 +1,4 @@
-<scheme name="$variantName" version="1" parent_scheme="Default">
+<scheme name="$displayName" version="1" parent_scheme="Default">
 	<colors>
 		<option name="CARET_COLOR" value="$muted"/>
 		<option name="CARET_ROW_COLOR" value="$highlightLow"/>
