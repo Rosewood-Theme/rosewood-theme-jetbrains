@@ -35,7 +35,10 @@
 		},
 		"ToolWindow": {
 			"background": "#040d0c",
-			"Header.background": "#11322f"
+			"Header": {
+				"background": "#11322f",
+				"inactiveBackground": "#11322f"
+			}
 		},
 		"Editor": {
 			"background": "#040d0c",
@@ -50,6 +53,46 @@
 		"ScrollBar": {
 			"thumbColor": "#1d504c",
 			"hoverThumbColor": "#568f8b"
+		}
+	},
+	"icons": {
+		"ColorPalette": {
+			"Objects.Blue": "#ff9c24",
+			"Objects.Green": "#c4fff7",
+			"Objects.Yellow": "#d66c5c",
+			"Objects.YellowDark": "#d66c5c",
+			"Objects.Red": "#f5003d",
+			"Objects.RedStatus": "#f5003d",
+			"Objects.Grey": "#568f8b",
+			"Objects.Purple": "#2bcabd",
+			"Objects.Pink": "#ff9c24",
+			"Objects.GreenAndroid": "#c4fff7",
+			"Objects.BlackText": "#040d0c",
+			"Actions.Blue": "#ff9c24",
+			"Actions.Green": "#c4fff7",
+			"Actions.Yellow": "#d66c5c",
+			"Actions.Red": "#f5003d",
+			"Actions.Grey": "#568f8b",
+			"Actions.GreyInline": "#568f8b",
+			"Actions.GreyInline.Dark": "#568f8b",
+			"Checkbox.Background.Default": "#11322f",
+			"Checkbox.Background.Default.Dark": "#11322f",
+			"Checkbox.Background.Disabled": "#568f8b",
+			"Checkbox.Background.Disabled.Dark": "#568f8b",
+			"Checkbox.Border.Default": "#1d504c",
+			"Checkbox.Border.Default.Dark": "#1d504c",
+			"Checkbox.Border.Selected": "#ff9c24",
+			"Checkbox.Border.Selected.Dark": "#ff9c24",
+			"Checkbox.Border.Disabled": "#568f8b",
+			"Checkbox.Border.Disabled.Dark": "#568f8b",
+			"Checkbox.Foreground.Selected": "#040d0c",
+			"Checkbox.Foreground.Selected.Dark": "#040d0c",
+			"Checkbox.Focus.Wide": "#ff9c24",
+			"Checkbox.Focus.Wide.Dark": "#ff9c24",
+			"Checkbox.Focus.Thin.Default": "#ff9c24",
+			"Checkbox.Focus.Thin.Default.Dark": "#ff9c24",
+			"Checkbox.Focus.Thin.Selected": "#ff9c24",
+			"Checkbox.Focus.Thin.Selected.Dark": "#ff9c24"
 		}
 	}
 }

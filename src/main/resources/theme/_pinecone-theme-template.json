@@ -35,7 +35,10 @@
 		},
 		"ToolWindow": {
 			"background": "$base",
-			"Header.background": "$surface"
+			"Header": {
+				"background": "$surface",
+				"inactiveBackground": "$surface"
+			}
 		},
 		"Editor": {
 			"background": "$base",
@@ -50,6 +53,46 @@
 		"ScrollBar": {
 			"thumbColor": "$overlay",
 			"hoverThumbColor": "$muted"
+		}
+	},
+	"icons": {
+		"ColorPalette": {
+			"Objects.Blue": "$function",
+			"Objects.Green": "$class",
+			"Objects.Yellow": "$constant",
+			"Objects.YellowDark": "$constant",
+			"Objects.Red": "$error",
+			"Objects.RedStatus": "$error",
+			"Objects.Grey": "$muted",
+			"Objects.Purple": "$keyword",
+			"Objects.Pink": "$function",
+			"Objects.GreenAndroid": "$class",
+			"Objects.BlackText": "$base",
+			"Actions.Blue": "$function",
+			"Actions.Green": "$class",
+			"Actions.Yellow": "$constant",
+			"Actions.Red": "$error",
+			"Actions.Grey": "$muted",
+			"Actions.GreyInline": "$muted",
+			"Actions.GreyInline.Dark": "$muted",
+			"Checkbox.Background.Default": "$surface",
+			"Checkbox.Background.Default.Dark": "$surface",
+			"Checkbox.Background.Disabled": "$muted",
+			"Checkbox.Background.Disabled.Dark": "$muted",
+			"Checkbox.Border.Default": "$overlay",
+			"Checkbox.Border.Default.Dark": "$overlay",
+			"Checkbox.Border.Selected": "$primary",
+			"Checkbox.Border.Selected.Dark": "$primary",
+			"Checkbox.Border.Disabled": "$muted",
+			"Checkbox.Border.Disabled.Dark": "$muted",
+			"Checkbox.Foreground.Selected": "$onPrimary",
+			"Checkbox.Foreground.Selected.Dark": "$onPrimary",
+			"Checkbox.Focus.Wide": "$primary",
+			"Checkbox.Focus.Wide.Dark": "$primary",
+			"Checkbox.Focus.Thin.Default": "$primary",
+			"Checkbox.Focus.Thin.Default.Dark": "$primary",
+			"Checkbox.Focus.Thin.Selected": "$primary",
+			"Checkbox.Focus.Thin.Selected.Dark": "$primary"
 		}
 	}
 }
