@@ -5,7 +5,7 @@
 		<option name="SELECTION_BACKGROUND" value="$highlightLow"/>
 		<option name="SELECTION_FOREGROUND" value="$text"/>
 		<option name="RIGHT_MARGIN_COLOR" value="$overlay"/>
-		<option name="INDENT_GUIDE" value="$highlightHigh"/>
+		<option name="INDENT_GUIDE" value="$highlightMed"/>
 		<option name="SELECTED_INDENT_GUIDE" value="$muted"/>
 		<option name="WHITESPACES" value="$muted"/>
 		<option name="GUTTER_BACKGROUND" value="$base"/>
