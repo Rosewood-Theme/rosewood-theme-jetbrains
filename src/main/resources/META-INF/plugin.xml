@@ -11,6 +11,10 @@
 
 	<extensions defaultExtensionNs="com.intellij">
 		<themeProvider id="c3e1ee20-d1bf-4c6b-b201-bc6148d663ef" path="/theme/Rosewood.theme.json"/>
+		<themeProvider id="f2273b65-27ba-4a82-879a-a671a75d99f4" path="/theme/Spruce.theme.json"/>
+		<themeProvider id="399ed402-1e27-4333-b9e3-028fc3d439b2" path="/theme/Mahogany.theme.json"/>
 		<themeProvider id="437bdf5d-fcc7-41cd-b11d-6ddb1fb6521f" path="/theme/Aspen.theme.json"/>
+		<themeProvider id="4a7edbef-690d-46eb-91b9-a78c9c8f3db2" path="/theme/Birch.theme.json"/>
+		<themeProvider id="31323893-a124-49da-9e00-5aba5b95d78f" path="/theme/Maple.theme.json"/>
 	</extensions>
 </idea-plugin>

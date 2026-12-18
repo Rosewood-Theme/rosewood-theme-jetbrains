@@ -4,9 +4,8 @@ The JetBrains port of [Rosewood Theme](https://rosewoodtheme.com/) — one plugi
 covers every IntelliJ-platform IDE (IntelliJ IDEA, PyCharm, WebStorm,
 PhpStorm, Rider, and the rest).
 
-Currently ported: **Rosewood** (dark) and **Aspen** (light). The other four
-variants (Spruce, Mahogany, Birch, Maple) aren't wired up yet — see the head
-repo's `NEXT-PORTS.md` for status.
+All 6 variants are ported: **Rosewood**, **Spruce**, **Mahogany** (dark),
+**Aspen**, **Birch**, **Maple** (light).
 
 ## Install
 

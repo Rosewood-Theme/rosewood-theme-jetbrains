@@ -1,7 +1,8 @@
 # Rosewood Theme (JetBrains) — working notes for Claude
 
 The JetBrains port of Rosewood Theme: one plugin, covering every
-IntelliJ-platform IDE. Currently ported: Rosewood (dark), Aspen (light).
+IntelliJ-platform IDE. All 6 variants are ported: Rosewood/Spruce/Mahogany
+(dark), Aspen/Birch/Maple (light).
 
 **The palette and the build tooling do not live here.** `pinecone.config.js`
 lives in the head repo: https://github.com/Rosewood-Theme/rosewood-theme — its
