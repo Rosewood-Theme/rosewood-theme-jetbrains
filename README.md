@@ -29,18 +29,21 @@ All 6 variants are ported: **Rosewood**, **Spruce**, **Mahogany** (dark),
 
 ## Install
 
-Not yet published to the JetBrains Marketplace. For now, build and install
-locally:
+Available on the [JetBrains Marketplace](https://plugins.jetbrains.com/plugin/37494-rosewood-theme):
+
+1. In your IDE, open **Settings → Plugins → Marketplace**.
+2. Search for **Rosewood Theme** and install it.
+3. Pick a variant under **Settings → Appearance & Behavior → Appearance →
+   Theme**.
+
+To build and install a local copy instead:
 
 ```sh
 ./gradlew buildPlugin
 ```
 
-Then in your IDE: **Settings → Plugins → ⚙️ → Install Plugin from Disk...**
-and pick the zip from `build/distributions/`.
-
-Once installed, pick a variant under **Settings → Appearance & Behavior →
-Appearance → Theme**.
+Then **Settings → Plugins → ⚙️ → Install Plugin from Disk...** and pick the
+zip from `build/distributions/`.
 
 ## Developing
 
