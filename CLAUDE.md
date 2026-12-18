@@ -50,6 +50,29 @@ this is nearly free and confirms a hex value landed correctly. Reserve an
 actual IDE reload for when you need to see rendering (a new variant, a
 mapping change affecting an attribute key you haven't verified before).
 
+## Language-specific attribute keys
+
+A generic `DEFAULT_*` key (e.g. `DEFAULT_KEYWORD`) isn't enough on its own —
+bundled languages (Java confirmed so far) define their own attribute keys
+(e.g. `JAVA_KEYWORD`) that *can* fall back to the matching `DEFAULT_*` key,
+but don't reliably: if a parent scheme (Darcula/Light, whichever the IDE
+falls back to) explicitly sets the language-specific key itself, that wins
+over our `DEFAULT_*` override, since fallback is only consulted when no
+scheme in the chain sets the specific key at all. The fix is
+`baseAttributes="DEFAULT_X"` redirects (see the end of
+`_pinecone-scheme-template.xml`'s `<attributes>` block) — one per
+language-specific key, pointing back at whichever `DEFAULT_*` role already
+covers it. Verified against the real external key names in
+`JavaHighlightingColors.java` (intellij-community source) rather than
+guessed.
+
+If another bundled language (Kotlin, Python, JS/TS, etc.) shows the same
+symptom — a role we've set generically doesn't apply, and a distinctly
+different, unfamiliar color shows through instead — it needs the same
+treatment: find that language's own `*HighlightingColors.java` (or
+equivalent) in intellij-community, and add `baseAttributes` redirects for
+its keys the same way.
+
 ## Packaging
 
 `tasks.processResources` in `build.gradle.kts` excludes

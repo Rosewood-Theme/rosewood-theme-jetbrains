@@ -197,5 +197,57 @@
 				<option name="FONT_TYPE" value="2"/>
 			</value>
 		</option>
+
+		<!-- Java's highlighter defines its own attribute keys instead of
+		     relying on the generic DEFAULT_* fallback above — if a parent
+		     scheme sets one of these explicitly (as the bundled Darcula/Light
+		     schemes do), that wins over our DEFAULT_* override, so Java files
+		     need their own redirect back to the roles we already defined. -->
+		<option name="JAVA_KEYWORD" baseAttributes="DEFAULT_KEYWORD"/>
+		<option name="JAVA_NUMBER" baseAttributes="DEFAULT_NUMBER"/>
+		<option name="JAVA_STRING" baseAttributes="DEFAULT_STRING"/>
+		<option name="JAVA_VALID_STRING_ESCAPE" baseAttributes="DEFAULT_STRING"/>
+		<option name="JAVA_INVALID_STRING_ESCAPE" baseAttributes="BAD_CHARACTER"/>
+		<option name="JAVA_LINE_COMMENT" baseAttributes="DEFAULT_LINE_COMMENT"/>
+		<option name="JAVA_BLOCK_COMMENT" baseAttributes="DEFAULT_BLOCK_COMMENT"/>
+		<option name="JAVA_DOC_COMMENT" baseAttributes="DEFAULT_DOC_COMMENT"/>
+		<option name="JAVA_DOC_TAG" baseAttributes="DEFAULT_METADATA"/>
+		<option name="JAVA_OPERATION_SIGN" baseAttributes="DEFAULT_OPERATION_SIGN"/>
+		<option name="JAVA_PARENTH" baseAttributes="DEFAULT_PARENTHS"/>
+		<option name="JAVA_BRACKETS" baseAttributes="DEFAULT_BRACKETS"/>
+		<option name="JAVA_BRACES" baseAttributes="DEFAULT_BRACES"/>
+		<option name="JAVA_COMMA" baseAttributes="DEFAULT_COMMA"/>
+		<option name="JAVA_DOT" baseAttributes="DEFAULT_DOT"/>
+		<option name="JAVA_SEMICOLON" baseAttributes="DEFAULT_SEMICOLON"/>
+		<option name="LOCAL_VARIABLE_ATTRIBUTES" baseAttributes="DEFAULT_LOCAL_VARIABLE"/>
+		<option name="REASSIGNED_LOCAL_VARIABLE_ATTRIBUTES" baseAttributes="DEFAULT_LOCAL_VARIABLE"/>
+		<option name="PARAMETER_ATTRIBUTES" baseAttributes="DEFAULT_PARAMETER"/>
+		<option name="LAMBDA_PARAMETER_ATTRIBUTES" baseAttributes="DEFAULT_PARAMETER"/>
+		<option name="REASSIGNED_PARAMETER_ATTRIBUTES" baseAttributes="DEFAULT_PARAMETER"/>
+		<option name="TYPE_PARAMETER_NAME_ATTRIBUTES" baseAttributes="DEFAULT_PARAMETER"/>
+		<option name="INSTANCE_FIELD_ATTRIBUTES" baseAttributes="DEFAULT_INSTANCE_FIELD"/>
+		<option name="INSTANCE_FINAL_FIELD_ATTRIBUTES" baseAttributes="DEFAULT_INSTANCE_FIELD"/>
+		<option name="RECORD_COMPONENT_ATTRIBUTES" baseAttributes="DEFAULT_INSTANCE_FIELD"/>
+		<option name="STATIC_FIELD_ATTRIBUTES" baseAttributes="DEFAULT_STATIC_FIELD"/>
+		<option name="STATIC_FIELD_IMPORTED_ATTRIBUTES" baseAttributes="DEFAULT_STATIC_FIELD"/>
+		<option name="STATIC_FINAL_FIELD_ATTRIBUTES" baseAttributes="DEFAULT_STATIC_FIELD"/>
+		<option name="STATIC_FINAL_FIELD_IMPORTED_ATTRIBUTES" baseAttributes="DEFAULT_STATIC_FIELD"/>
+		<option name="CLASS_NAME_ATTRIBUTES" baseAttributes="DEFAULT_CLASS_NAME"/>
+		<option name="ANONYMOUS_CLASS_NAME_ATTRIBUTES" baseAttributes="DEFAULT_CLASS_NAME"/>
+		<option name="IMPLICIT_ANONYMOUS_CLASS_PARAMETER_ATTRIBUTES" baseAttributes="DEFAULT_CLASS_NAME"/>
+		<option name="ENUM_NAME_ATTRIBUTES" baseAttributes="DEFAULT_CLASS_NAME"/>
+		<option name="RECORD_NAME_ATTRIBUTES" baseAttributes="DEFAULT_CLASS_NAME"/>
+		<option name="ABSTRACT_CLASS_NAME_ATTRIBUTES" baseAttributes="DEFAULT_CLASS_NAME"/>
+		<option name="INTERFACE_NAME_ATTRIBUTES" baseAttributes="DEFAULT_INTERFACE_NAME"/>
+		<option name="METHOD_CALL_ATTRIBUTES" baseAttributes="DEFAULT_FUNCTION_CALL"/>
+		<option name="STATIC_METHOD_ATTRIBUTES" baseAttributes="DEFAULT_FUNCTION_CALL"/>
+		<option name="STATIC_METHOD_IMPORTED_ATTRIBUTES" baseAttributes="DEFAULT_FUNCTION_CALL"/>
+		<option name="ABSTRACT_METHOD_ATTRIBUTES" baseAttributes="DEFAULT_FUNCTION_CALL"/>
+		<option name="INHERITED_METHOD_ATTRIBUTES" baseAttributes="DEFAULT_FUNCTION_CALL"/>
+		<option name="CONSTRUCTOR_CALL_ATTRIBUTES" baseAttributes="DEFAULT_FUNCTION_CALL"/>
+		<option name="METHOD_DECLARATION_ATTRIBUTES" baseAttributes="DEFAULT_FUNCTION_DECLARATION"/>
+		<option name="CONSTRUCTOR_DECLARATION_ATTRIBUTES" baseAttributes="DEFAULT_FUNCTION_DECLARATION"/>
+		<option name="ANNOTATION_NAME_ATTRIBUTES" baseAttributes="DEFAULT_METADATA"/>
+		<option name="ANNOTATION_ATTRIBUTE_NAME_ATTRIBUTES" baseAttributes="DEFAULT_METADATA"/>
 	</attributes>
 </scheme>
