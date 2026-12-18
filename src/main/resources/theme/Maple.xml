@@ -199,6 +199,14 @@
 				<option name="EFFECT_TYPE" value="2"/>
 			</value>
 		</option>
+		<!-- An unresolved/ambiguous reference ("Unknown symbol" in
+		     Settings) — labeled as its own severity rather than a plain
+		     error, but reads the same way to someone looking at it. -->
+		<option name="WRONG_REFERENCES_ATTRIBUTES">
+			<value>
+				<option name="FOREGROUND" value="e50039"/>
+			</value>
+		</option>
 		<option name="WARNING_ATTRIBUTES">
 			<value>
 				<option name="EFFECT_COLOR" value="996900"/>
