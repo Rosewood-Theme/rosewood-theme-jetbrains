@@ -246,6 +246,16 @@
 				<option name="FOREGROUND" value="$muted"/>
 			</value>
 		</option>
+		<!-- The clickable brace backdrop for a one-line method/lambda body
+		     (click to expand to multiple lines). Left unset, this falls
+		     back to the bundled scheme's own flat green, unrelated to this
+		     theme's palette. -->
+		<option name="FOLDED_TEXT_ATTRIBUTES">
+			<value>
+				<option name="FOREGROUND" value="$muted"/>
+				<option name="BACKGROUND" value="$highlightLow"/>
+			</value>
+		</option>
 		<!-- Inline parameter-name hints (e.g. the "width:" shown before a
 		     bare literal argument). Also unset by default, falling back to
 		     a flat gray pill that doesn't match the rest of the theme. -->
