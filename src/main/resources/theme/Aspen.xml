@@ -119,6 +119,20 @@
 				<option name="FOREGROUND" value="b2384c"/>
 			</value>
 		</option>
+		<!-- A doc-comment tag (@author, @param, etc.) — same role as an
+		     annotation, since both are structured metadata rather than
+		     prose. -->
+		<option name="DEFAULT_DOC_COMMENT_TAG">
+			<value>
+				<option name="FOREGROUND" value="b2384c"/>
+			</value>
+		</option>
+		<option name="DEFAULT_DOC_COMMENT_TAG_VALUE">
+			<value>
+				<option name="FOREGROUND" value="6e5e65"/>
+				<option name="FONT_TYPE" value="2"/>
+			</value>
+		</option>
 		<option name="DEFAULT_DOT">
 			<value>
 				<option name="FOREGROUND" value="837143"/>
@@ -191,6 +205,18 @@
 				<option name="EFFECT_TYPE" value="2"/>
 			</value>
 		</option>
+		<!-- The brace/bracket pair matching the one under the caret. -->
+		<option name="MATCHED_BRACE_ATTRIBUTES">
+			<value>
+				<option name="BACKGROUND" value="e6d5dc"/>
+				<option name="FONT_TYPE" value="1"/>
+			</value>
+		</option>
+		<option name="UNMATCHED_BRACE_ATTRIBUTES">
+			<value>
+				<option name="FOREGROUND" value="e50039"/>
+			</value>
+		</option>
 		<option name="TODO_DEFAULT_ATTRIBUTES">
 			<value>
 				<option name="FOREGROUND" value="b2384c"/>
@@ -249,7 +275,7 @@
 		<option name="JAVA_LINE_COMMENT" baseAttributes="DEFAULT_LINE_COMMENT"/>
 		<option name="JAVA_BLOCK_COMMENT" baseAttributes="DEFAULT_BLOCK_COMMENT"/>
 		<option name="JAVA_DOC_COMMENT" baseAttributes="DEFAULT_DOC_COMMENT"/>
-		<option name="JAVA_DOC_TAG" baseAttributes="DEFAULT_METADATA"/>
+		<option name="JAVA_DOC_TAG" baseAttributes="DEFAULT_DOC_COMMENT_TAG"/>
 		<option name="JAVA_OPERATION_SIGN" baseAttributes="DEFAULT_OPERATION_SIGN"/>
 		<option name="JAVA_PARENTH" baseAttributes="DEFAULT_PARENTHS"/>
 		<option name="JAVA_BRACKETS" baseAttributes="DEFAULT_BRACKETS"/>
