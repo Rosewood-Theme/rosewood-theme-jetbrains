@@ -197,6 +197,44 @@
 				<option name="FONT_TYPE" value="2"/>
 			</value>
 		</option>
+		<!-- A declaration IntelliJ considers unused (no usages found) —
+		     same role as the sidebar's dimmed, non-clickable file entries,
+		     so it reads as "present but quiet" rather than clashing with
+		     the rest of the dimmed roles. Left unset, this falls back to a
+		     cool gray tuned for the bundled dark scheme's background, which
+		     reads poorly against this one. -->
+		<option name="NOT_USED_ELEMENT_ATTRIBUTES">
+			<value>
+				<option name="FOREGROUND" value="657775"/>
+			</value>
+		</option>
+		<!-- Inline parameter-name hints (e.g. the "width:" shown before a
+		     bare literal argument). Also unset by default, falling back to
+		     a flat gray pill that doesn't match the rest of the theme. -->
+		<option name="INLAY_DEFAULT">
+			<value>
+				<option name="FOREGROUND" value="5e6e6d"/>
+				<option name="BACKGROUND" value="f1f4f4"/>
+			</value>
+		</option>
+		<option name="INLINE_PARAMETER_HINT">
+			<value>
+				<option name="FOREGROUND" value="5e6e6d"/>
+				<option name="BACKGROUND" value="f1f4f4"/>
+			</value>
+		</option>
+		<option name="INLINE_PARAMETER_HINT_CURRENT">
+			<value>
+				<option name="FOREGROUND" value="2e261f"/>
+				<option name="BACKGROUND" value="d5e6e5"/>
+			</value>
+		</option>
+		<option name="INLINE_PARAMETER_HINT_HIGHLIGHTED">
+			<value>
+				<option name="FOREGROUND" value="2e261f"/>
+				<option name="BACKGROUND" value="b5d9d6"/>
+			</value>
+		</option>
 
 		<!-- Java's highlighter defines its own attribute keys instead of
 		     relying on the generic DEFAULT_* fallback above — if a parent
