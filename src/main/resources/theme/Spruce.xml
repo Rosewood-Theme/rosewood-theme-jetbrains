@@ -8,7 +8,7 @@
 		<option name="INDENT_GUIDE" value="28534f"/>
 		<option name="SELECTED_INDENT_GUIDE" value="568f8b"/>
 		<option name="WHITESPACES" value="568f8b"/>
-		<option name="GUTTER_BACKGROUND" value="040d0c"/>
+		<option name="GUTTER_BACKGROUND" value="051210"/>
 		<option name="LINE_NUMBERS_COLOR" value="759e9b"/>
 		<option name="ADDED_LINES_COLOR" value="c4fff7"/>
 		<option name="MODIFIED_LINES_COLOR" value="ff9c24"/>
@@ -18,7 +18,7 @@
 		<option name="TEXT">
 			<value>
 				<option name="FOREGROUND" value="fbeee3"/>
-				<option name="BACKGROUND" value="040d0c"/>
+				<option name="BACKGROUND" value="051210"/>
 			</value>
 		</option>
 		<option name="DEFAULT_LINE_COMMENT">

@@ -5,7 +5,7 @@
 	"editorScheme": "/theme/Mahogany.xml",
 	"ui": {
 		"*": {
-			"background": "#120604",
+			"background": "#160805",
 			"foreground": "#fbeee3",
 			"selectionBackground": "#512e24",
 			"selectionForeground": "#fbeee3",
@@ -17,7 +17,7 @@
 		"Button": {
 			"default.startBackground": "#70a472",
 			"default.endBackground": "#70a472",
-			"default.foreground": "#120604",
+			"default.foreground": "#160805",
 			"startBackground": "#33170f",
 			"endBackground": "#33170f"
 		},
@@ -27,7 +27,7 @@
 			"visitedForeground": "#b4e2cc"
 		},
 		"List": {
-			"background": "#120604",
+			"background": "#160805",
 			"foreground": "#fbeee3",
 			"selectionBackground": "#694035",
 			"selectionForeground": "#fbeee3",
@@ -45,14 +45,14 @@
 			}
 		},
 		"ToolWindow": {
-			"background": "#120604",
+			"background": "#160805",
 			"Header": {
 				"background": "#33170f",
 				"inactiveBackground": "#33170f"
 			}
 		},
 		"Editor": {
-			"background": "#120604",
+			"background": "#160805",
 			"foreground": "#fbeee3"
 		},
 		"EditorTabs": {
@@ -77,7 +77,7 @@
 			"Objects.Grey": "#9f6c60",
 			"Objects.Purple": "#d66c5c",
 			"Objects.Pink": "#33170f",
-			"Objects.BlackText": "#120604",
+			"Objects.BlackText": "#160805",
 			"Actions.Blue": "#70a472",
 			"Actions.Green": "#b4e2cc",
 			"Actions.Yellow": "#ff9c24",
@@ -119,8 +119,8 @@
 			"Checkbox.Border.Selected.Dark": "#70a472",
 			"Checkbox.Border.Disabled": "#9f6c60",
 			"Checkbox.Border.Disabled.Dark": "#9f6c60",
-			"Checkbox.Foreground.Selected": "#120604",
-			"Checkbox.Foreground.Selected.Dark": "#120604",
+			"Checkbox.Foreground.Selected": "#160805",
+			"Checkbox.Foreground.Selected.Dark": "#160805",
 			"Checkbox.Foreground.Disabled": "#9f6c60",
 			"Checkbox.Foreground.Disabled.Dark": "#9f6c60",
 			"Checkbox.Focus.Wide": "#70a472",
